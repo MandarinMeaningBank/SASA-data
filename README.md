@@ -2,7 +2,7 @@
 
 Open-source **automated scoring tool**, **interactive web interface**, **replication script**, and **derived datasets** accompanying the study:
 
-> **Measuring Structure-Aware Syntactic Accuracy in Learner Language**
+> **Comparing Learner and Target Syntax: A Structure-Aware Measure of Syntactic Accuracy in Learner English**
 
 **Structure-Aware Syntactic Accuracy (SASA)** quantifies sentence-level syntactic correspondence between a learner sentence and its corrected target counterpart within the [Universal Dependencies (UD)](https://universaldependencies.org/) framework. By transforming parallel dependency trees into head-centered hypergraphs, applying bottom-up hierarchical weighting, and normalizing similarity onto $[0, 1]$, SASA distinguishes localized peripheral edits from clause-level structural reorganization while remaining transparent and inspectable.
 
@@ -40,6 +40,8 @@ The web interface supports three workflows:
 3. **Batch CSV Scoring**: Upload or paste a CSV file containing `learner,target` columns and download a scored `learner,target,sasa` CSV table.
 
 *(A standalone browser version is also available in [`docs/index.html`](docs/index.html).)*
+
+![SASA Interactive Web Interface](docs/web_interface_preview.png)
 
 ---
 
