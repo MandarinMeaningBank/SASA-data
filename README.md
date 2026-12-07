@@ -41,7 +41,7 @@ The web interface supports three workflows:
 
 *(A standalone browser version is also available in [`docs/index.html`](docs/index.html).)*
 
-![SASA Interactive Web Interface](docs/web_interface_preview.jpg)
+![SASA Interactive Web Interface](docs/web_interface_preview.png)
 
 ---
 
